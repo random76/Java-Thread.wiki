@@ -1,1 +1,0 @@
-[Вступление](https://github.com/random76/Java-Thread/wiki/Preface)
