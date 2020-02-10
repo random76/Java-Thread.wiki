@@ -1,7 +1,7 @@
 ![1](https://imgur.com/download/qXtvk0Q/)
 
 [`Вступление`](https://github.com/random76/Java-Thread/wiki/Preface) [`Книги`](https://github.com/random76/Java-Thread/wiki/Books) [`Туториалы`](https://github.com/random76/Java-Thread/wiki/Tutorials) [`Практика`](https://github.com/random76/Java-Thread/wiki/Practice) [`Frameworks`](https://github.com/random76/Java-Thread/wiki/Frameworks) [`Интервью`](https://github.com/random76/Java-Thread/wiki/Interview) [`Андроид`](https://github.com/random76/Java-Thread/wiki/Android) [`Архив тредов`](https://github.com/random76/Java-Thread/wiki/Archive)
-
+#
 ### ❗❗❗FAQ:
 **Q: ЧТО СКАЖЕТЕ ЗА ДЖАВАРАШ?**  
 A: Худшая инвестиция в твоей жизни. Огромное количество говнокода, оторванные от жизни задачки, 1000 заданий по выводу в консоль какого-то говна.
